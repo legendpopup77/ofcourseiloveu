@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Ark</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 첫 화면: 흰 바탕에 검은 글씨 -->
+  <div id="intro">
+    <button id="enter">of course i love u</button>
+  </div>
+
+  <!-- 방주 장면 -->
+  <main id="scene" aria-hidden="true">
+    <div id="stage"></div>
+
+    <!-- 캐릭터 클릭하면 가운데 뜨는 명대사 -->
+    <div id="quote">
+      <p id="quote-text"></p>
+      <p id="quote-name"></p>
+    </div>
+
+    <button id="sound">sound on</button>
+  </main>
+
+  <!-- 편집 모드 패널 (숫자 0 키로 켜고 끄기) -->
+  <div id="edit-panel">
+    <p><b>편집 모드</b> · 끌어서 옮기기 · 오른쪽 아래 모서리로 크기 조절 (Shift 누르면 비율 유지) · 0으로 끄기</p>
+    <div class="edit-row">
+      선택: <b id="sel-name">없음</b>
+      <button id="front-btn">맨 앞으로</button>
+      <button id="back-btn">맨 뒤로</button>
+    </div>
+    <button id="copy-btn">위치 코드 복사</button>
+    <span id="copy-msg"></span>
+    <textarea id="code-out" readonly></textarea>
+  </div>
+
+  <!-- 배경음악: music 폴더에 last-night-on-earth.mp3 넣으면 재생됨 -->
+  <audio id="bgm" src="music/last-night-on-earth.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
